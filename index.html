@@ -93,7 +93,7 @@
     .impact-steps span { color: var(--muted); font-size: 13px; line-height: 1.6; }
     .value-section .section-head { max-width: 790px; }
     .value-section .icon { border-color: rgba(255,107,129,.22); background: rgba(255,107,129,.06); color: var(--salmon); }
-    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: steps; }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: steps; }
     .step { padding-top: 25px; border-top: 1px solid var(--line); }
     .step-number { margin-bottom: 16px; color: var(--cyan); font-size: 12px; font-weight: 750; letter-spacing: 1.3px; }
     .step h3 { margin-bottom: 10px; font-size: 20px; }
@@ -129,6 +129,7 @@
       .hero-copy { max-width: 680px; }
       .hero-art, .impact-art { max-width: 720px; }
       .impact-grid { grid-template-columns: 1fr; gap: 42px; }
+      .steps { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 800px) {
       .nav-links a:not(.button) { display: none; }
@@ -295,14 +296,19 @@
     <section id="how-it-works">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">A focused measurement engagement</div>
-          <h2>Start with the question. <span>Build the measurement plan.</span></h2>
-          <p class="section-copy">The right setup depends on your campaigns, content, sites, and reporting needs. We begin with the decision you need to make or the value you need to demonstrate.</p>
+          <div class="eyebrow">How Attention Signals works</div>
+          <h2>From separate signals to a customer journey <span>you can inspect.</span></h2>
+          <p class="section-copy">MediaJel tags collect ad, content, and outcome events. Our attribution engine connects those events using the identifiers and matching methods permitted for your implementation, then applies the attribution window and reporting rules you choose.</p>
         </div>
         <div class="steps">
-          <article class="step"><div class="step-number">01 / MAP</div><h3>Define the measurement question</h3><p>For advertisers, that may be which campaigns and inventory preceded purchases. For publishers, it may be which sponsored stories readers consumed before customer actions.</p></article>
-          <article class="step"><div class="step-number">02 / INSTRUMENT</div><h3>Connect the appropriate signals</h3><p>We map the impression and conversion tags or publisher measurement implementation to your sites, existing operation, and agreed outcomes.</p></article>
-          <article class="step"><div class="step-number">03 / ACT</div><h3>Turn evidence into decisions</h3><p>Use advertising attribution to inform media decisions, or use content-to-outcome reporting to demonstrate value to sponsors and advertisers.</p></article>
+          <article class="step"><div class="step-number">01 / CAPTURE</div><h3>Collect exposure and outcome events</h3><p>An impression tag records ad exposure with campaign and DSP context. Activity tags on participating sites record content readership, visits, sign-ups, and purchases.</p></article>
+          <article class="step"><div class="step-number">02 / MATCH</div><h3>Connect events across sites</h3><p>Deterministic matching uses shared identifiers when available. Probabilistic algorithms evaluate permitted device and network signals to connect events when direct identifiers are unavailable.</p></article>
+          <article class="step"><div class="step-number">03 / CONFIGURE</div><h3>Set the attribution rules</h3><p>Choose an attribution window of up to 30 days and the permitted matching methods. Matching precedence and event deduplication determine how credit is assigned.</p></article>
+          <article class="step"><div class="step-number">04 / REPORT</div><h3>See why each outcome matched</h3><p>Reports retain the touchpoints, campaign or content context, match method, and attribution window, so you can inspect the evidence behind the result.</p></article>
+        </div>
+        <div class="dsp-note">
+          <div><strong>Transparent by design.</strong><span>See which interactions were connected, which matching method was used, and which rules produced the report. Privacy controls and IP-frequency filters are part of the measurement process.</span></div>
+          <div class="dsp-badge">VISIBLE MATCH METHODS</div>
         </div>
       </div>
     </section>
