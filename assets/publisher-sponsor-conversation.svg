@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">The Sponsor Conversation — evidence for content sales and renewals</title>
+  <desc id="desc">A publisher presents a content-to-outcome report to a happy sponsor, with sponsored-story readership connected to visits, sign-ups and purchases.</desc>
+  <defs>
+    <linearGradient id="human" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff85be"/><stop offset=".55" stop-color="#ff4d9d"/><stop offset="1" stop-color="#a88bff"/></linearGradient>
+    <linearGradient id="journey" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00baff"/><stop offset=".5" stop-color="#a88bff"/><stop offset="1" stop-color="#ff4d9d"/></linearGradient>
+    <radialGradient id="pinkHalo"><stop stop-color="#ff4d9d" stop-opacity=".17"/><stop offset="1" stop-color="#ff4d9d" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blueHalo"><stop stop-color="#00baff" stop-opacity=".12"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#020617" flood-opacity=".5"/></filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .label { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 750; letter-spacing: 1.4px; }
+      .title { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 650; fill: #f8fafc; }
+      .copy { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 450; fill: #8c9bb5; }
+      .chip { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 650; fill: #f8fafc; }
+      .journey-line { stroke-dasharray: 4 11; animation: travel 3s linear infinite; }
+      .publisher { transform-box: fill-box; transform-origin: center bottom; animation: present 4s ease-in-out infinite; }
+      .sponsor { transform-box: fill-box; transform-origin: center bottom; animation: celebrate 4s ease-in-out infinite; }
+      .report-row { transform-box: fill-box; transform-origin: center; animation: report 6s ease-in-out infinite; }
+      .report-row.two { animation-delay: .7s; } .report-row.three { animation-delay: 1.4s; }
+      .value-badge { transform-box: fill-box; transform-origin: center; animation: value 6s ease-in-out infinite; }
+      .spark { transform-box: fill-box; transform-origin: center; animation: sparkle 3.4s ease-in-out infinite; }
+      .spark.delay { animation-delay: -1.7s; }
+      @keyframes travel { to { stroke-dashoffset: -60; } }
+      @keyframes present { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+      @keyframes celebrate { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(1deg); } }
+      @keyframes report { 0%,70%,100% { transform: scale(1); opacity: .8; } 8%,20% { transform: scale(1.025); opacity: 1; } }
+      @keyframes value { 0%,100% { transform: scale(.98); opacity: .75; } 35%,70% { transform: scale(1.02); opacity: 1; } }
+      @keyframes sparkle { 0%,100% { transform: scale(.8) rotate(0); opacity: .4; } 50% { transform: scale(1.2) rotate(20deg); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .journey-line, .publisher, .sponsor, .report-row, .value-badge, .spark { animation: none; }
+        .motion-only { display: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="650" fill="#090e1a"/>
+  <ellipse cx="170" cy="320" rx="270" ry="280" fill="url(#blueHalo)"/>
+  <ellipse cx="520" cy="280" rx="370" ry="310" fill="url(#pinkHalo)"/>
+
+  <g filter="url(#shadow)"><rect x="30" y="25" width="284" height="34" rx="17" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".32"/></g>
+  <circle cx="51" cy="42" r="3.5" fill="#ff4d9d" filter="url(#glow)"/>
+  <text x="65" y="46" class="label" fill="#ff85be">THE SPONSOR CONVERSATION</text>
+  <text x="870" y="46" text-anchor="end" class="label" fill="#b7a4ff">FOR PUBLISHERS</text>
+
+  <g filter="url(#shadow)">
+    <rect x="30" y="112" width="190" height="176" rx="19" fill="#111a2e" stroke="#00baff" stroke-opacity=".28"/>
+    <rect x="250" y="90" width="400" height="420" rx="22" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".38"/>
+    <rect x="680" y="112" width="190" height="176" rx="19" fill="#111a2e" stroke="#a88bff" stroke-opacity=".28"/>
+  </g>
+
+  <text x="52" y="143" class="label" fill="#00baff">YOUR SPONSORED STORY</text>
+  <rect x="52" y="163" width="146" height="99" rx="11" fill="#17213a"/>
+  <rect x="64" y="176" width="55" height="16" rx="8" fill="#a88bff" fill-opacity=".15"/>
+  <text x="72" y="187" class="label" fill="#b7a4ff" style="font-size:7px;letter-spacing:.8px">ARTICLE</text>
+  <text x="64" y="215" class="title" style="font-size:16px">Content your</text>
+  <text x="64" y="235" class="title" style="font-size:16px">audience values.</text>
+  <path d="M64 250h96" stroke="#71809e" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+
+  <text x="702" y="143" class="label" fill="#b7a4ff">YOUR SPONSOR</text>
+  <circle cx="775" cy="194" r="29" fill="#a88bff" fill-opacity=".13" stroke="#a88bff" stroke-opacity=".45"/>
+  <path d="M757 194h36M775 176v36" stroke="#b7a4ff" stroke-width="3" stroke-linecap="round"/>
+  <text x="775" y="246" text-anchor="middle" class="chip">A value story</text>
+  <text x="775" y="266" text-anchor="middle" class="copy">they can understand</text>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M220 211H250" stroke="#273149" stroke-width="11"/>
+    <path class="journey-line" d="M220 211H250" stroke="url(#journey)" stroke-width="2.5"/>
+    <path d="M650 211H680" stroke="#273149" stroke-width="11"/>
+    <path class="journey-line" d="M650 211H680" stroke="url(#journey)" stroke-width="2.5"/>
+  </g>
+
+  <text x="280" y="128" class="label" fill="#ff85be">CONTENT-TO-OUTCOME REPORT</text>
+  <text x="280" y="168" class="title" style="font-size:23px">Your readers went on to:</text>
+  <text x="280" y="194" class="copy">Evidence connected to your sponsored content.</text>
+
+  <g class="report-row">
+    <rect x="280" y="220" width="340" height="56" rx="12" fill="#00baff" fill-opacity=".07" stroke="#00baff" stroke-opacity=".25"/>
+    <circle cx="309" cy="248" r="13" fill="#00baff" fill-opacity=".15" stroke="#00baff" stroke-opacity=".55"/>
+    <path d="m303 248 4 4 8-9" fill="none" stroke="#00baff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="335" y="254" class="chip">Visited the sponsor’s website</text>
+  </g>
+  <g class="report-row two">
+    <rect x="280" y="291" width="340" height="56" rx="12" fill="#a88bff" fill-opacity=".07" stroke="#a88bff" stroke-opacity=".25"/>
+    <circle cx="309" cy="319" r="13" fill="#a88bff" fill-opacity=".15" stroke="#a88bff" stroke-opacity=".55"/>
+    <path d="m303 319 4 4 8-9" fill="none" stroke="#b7a4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="335" y="325" class="chip">Completed a sign-up</text>
+  </g>
+  <g class="report-row three">
+    <rect x="280" y="362" width="340" height="56" rx="12" fill="#ff4d9d" fill-opacity=".07" stroke="#ff4d9d" stroke-opacity=".3"/>
+    <circle cx="309" cy="390" r="13" fill="#ff4d9d" fill-opacity=".15" stroke="#ff4d9d" stroke-opacity=".55"/>
+    <path d="m303 390 4 4 8-9" fill="none" stroke="#ff85be" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="335" y="396" class="chip">Made a purchase</text>
+  </g>
+  <g class="value-badge">
+    <rect x="280" y="444" width="340" height="40" rx="20" fill="#ff4d9d" fill-opacity=".13" stroke="#ff4d9d" stroke-opacity=".45"/>
+    <circle cx="302" cy="464" r="4" fill="#ff85be" filter="url(#glow)"/>
+    <text x="315" y="468" class="label" fill="#ff85be">SPONSOR VALUE DEMONSTRATED</text>
+  </g>
+
+  <g class="publisher">
+    <circle cx="125" cy="369" r="32" fill="#00baff"/>
+    <circle cx="115" cy="363" r="2.7" fill="#090e1a"/><circle cx="135" cy="363" r="2.7" fill="#090e1a"/>
+    <path d="M114 378Q125 388 136 378" fill="none" stroke="#090e1a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M83 485V423Q83 393 125 393Q167 393 167 423V485Z" fill="#00baff" opacity=".18"/>
+    <path d="M83 485V423Q83 393 125 393Q167 393 167 423V485" fill="none" stroke="#00baff" stroke-width="4"/>
+    <path d="M160 421Q197 410 237 367" fill="none" stroke="#00baff" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="240" cy="364" r="7" fill="#00baff"/>
+    <path d="M89 424 62 453" stroke="#00baff" stroke-width="9" stroke-linecap="round"/>
+    <text x="125" y="513" text-anchor="middle" class="label" fill="#00baff">YOU, THE PUBLISHER</text>
+  </g>
+
+  <g class="sponsor">
+    <circle cx="775" cy="369" r="32" fill="url(#human)"/>
+    <circle cx="765" cy="363" r="2.7" fill="#090e1a"/><circle cx="785" cy="363" r="2.7" fill="#090e1a"/>
+    <path d="M764 378Q775 389 786 378" fill="none" stroke="#090e1a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M733 485V423Q733 393 775 393Q817 393 817 423V485Z" fill="url(#human)" opacity=".2"/>
+    <path d="M733 485V423Q733 393 775 393Q817 393 817 423V485" fill="none" stroke="url(#human)" stroke-width="4"/>
+    <path d="M739 420 704 386M811 420 840 383" fill="none" stroke="#ff4d9d" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="701" cy="383" r="7" fill="#ff85be"/><circle cx="842" cy="380" r="7" fill="#ff85be"/>
+    <text x="775" y="513" text-anchor="middle" class="label" fill="#ff85be">A HAPPIER SPONSOR</text>
+  </g>
+
+  <g class="spark"><path d="M698 325v18M689 334h18" stroke="#00baff" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g class="spark delay"><path d="M843 330v18M834 339h18" stroke="#ff85be" stroke-width="2.5" stroke-linecap="round"/><circle cx="210" cy="339" r="4" fill="#a88bff"/></g>
+
+  <g class="motion-only" filter="url(#glow)">
+    <circle r="5" fill="#ff85be"><animateMotion path="M220 211H250" dur="2s" repeatCount="indefinite"/></circle>
+    <circle r="5" fill="#ff4d9d"><animateMotion path="M650 211H680" dur="2s" begin="1s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <text x="450" y="568" text-anchor="middle" class="title" style="font-size:22px">Bring evidence to your next sponsor conversation.</text>
+  <text x="450" y="598" text-anchor="middle" class="copy" style="font-size:14px">Support content sales, renewals, and upsells with visible audience journeys.</text>
+</svg>

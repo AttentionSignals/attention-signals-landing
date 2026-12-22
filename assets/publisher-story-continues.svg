@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-labelledby="title desc">
+  <title id="title">The Story Continues — from readership to sponsor-ready evidence</title>
+  <desc id="desc">A happy reader discovers a story on a publication, subsequently visits another site, signs up and purchases, and the journey becomes a sponsor-ready report.</desc>
+  <defs>
+    <linearGradient id="journey" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00baff"/><stop offset=".5" stop-color="#a88bff"/><stop offset="1" stop-color="#ff4d9d"/>
+    </linearGradient>
+    <linearGradient id="human" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff85be"/><stop offset=".55" stop-color="#ff4d9d"/><stop offset="1" stop-color="#a88bff"/>
+    </linearGradient>
+    <radialGradient id="blueHalo"><stop stop-color="#00baff" stop-opacity=".14"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pinkHalo"><stop stop-color="#ff4d9d" stop-opacity=".16"/><stop offset="1" stop-color="#ff4d9d" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#020617" flood-opacity=".5"/></filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <g id="reader">
+      <circle cx="0" cy="-35" r="22" fill="currentColor"/>
+      <circle cx="-7" cy="-39" r="2" fill="#090e1a"/><circle cx="7" cy="-39" r="2" fill="#090e1a"/>
+      <path d="M-7-30Q0-23 7-30" fill="none" stroke="#090e1a" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M-29 34V10Q-29-10 0-10Q29-10 29 10V34Z" fill="currentColor" opacity=".22"/>
+      <path d="M-29 34V10Q-29-10 0-10Q29-10 29 10V34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <style>
+      .label { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 750; letter-spacing: 1.4px; }
+      .title { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 650; fill: #f8fafc; }
+      .copy { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 450; fill: #8c9bb5; }
+      .chip { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 650; fill: #f8fafc; }
+      .journey-line { stroke-dasharray: 4 11; animation: travel 3s linear infinite; }
+      .reader-bob, .action-person { transform-box: fill-box; transform-origin: center bottom; animation: bob 4s ease-in-out infinite; }
+      .outcome { transform-box: fill-box; transform-origin: center; animation: glow 6s ease-in-out infinite; }
+      .outcome.two { animation-delay: .65s; } .outcome.three { animation-delay: 1.3s; }
+      .report-row { transform-box: fill-box; transform-origin: center; animation: report 6s ease-in-out infinite; }
+      .report-row.two { animation-delay: .65s; } .report-row.three { animation-delay: 1.3s; }
+      .report-ready { animation: ready 6s ease-in-out infinite; }
+      .spark { transform-box: fill-box; transform-origin: center; animation: sparkle 3.4s ease-in-out infinite; }
+      .spark.delay { animation-delay: -1.7s; }
+      @keyframes travel { to { stroke-dashoffset: -60; } }
+      @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      @keyframes glow { 0%,70%,100% { transform: scale(1); opacity: .78; } 8%,20% { transform: scale(1.04); opacity: 1; } }
+      @keyframes report { 0%,70%,100% { opacity: .78; } 8%,20% { opacity: 1; } }
+      @keyframes ready { 0%,100% { opacity: .72; } 35%,70% { opacity: 1; } }
+      @keyframes sparkle { 0%,100% { transform: scale(.8) rotate(0); opacity: .4; } 50% { transform: scale(1.2) rotate(20deg); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .journey-line, .reader-bob, .action-person, .outcome, .report-row, .report-ready, .spark { animation: none; }
+        .motion-only { display: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="650" fill="#090e1a"/>
+  <ellipse cx="150" cy="280" rx="270" ry="280" fill="url(#blueHalo)"/>
+  <ellipse cx="690" cy="290" rx="300" ry="290" fill="url(#pinkHalo)"/>
+
+  <g filter="url(#shadow)"><rect x="30" y="25" width="250" height="34" rx="17" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".32"/></g>
+  <circle cx="51" cy="42" r="3.5" fill="#ff4d9d" filter="url(#glow)"/>
+  <text x="65" y="46" class="label" fill="#ff85be">THE STORY CONTINUES</text>
+  <text x="870" y="46" text-anchor="end" class="label" fill="#b7a4ff">FOR PUBLISHERS</text>
+
+  <g filter="url(#shadow)">
+    <rect x="30" y="115" width="245" height="385" rx="22" fill="#111a2e" stroke="#00baff" stroke-opacity=".3"/>
+    <rect x="315" y="145" width="235" height="355" rx="22" fill="#111a2e" stroke="#a88bff" stroke-opacity=".3"/>
+    <rect x="590" y="100" width="280" height="400" rx="22" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".38"/>
+  </g>
+
+  <text x="55" y="150" class="label" fill="#00baff">YOUR PUBLICATION</text>
+  <g>
+    <rect x="55" y="174" width="195" height="174" rx="13" fill="#17213a" stroke="#00baff" stroke-opacity=".3"/>
+    <rect x="70" y="190" width="83" height="20" rx="10" fill="#a88bff" fill-opacity=".13"/>
+    <text x="80" y="204" class="label" fill="#b7a4ff" style="font-size:8px;letter-spacing:1px">SPONSORED STORY</text>
+    <text x="70" y="239" class="title">A story worth</text>
+    <text x="70" y="264" class="title">discovering.</text>
+    <path d="M70 288h140M70 304h124M70 320h91" stroke="#71809e" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="225" cy="195" r="4" fill="#00baff"/>
+  </g>
+  <g transform="translate(103 428) scale(.82)" color="#00baff"><g class="reader-bob"><use href="#reader"/></g></g>
+  <text x="150" y="411" class="chip">A person reads</text>
+  <text x="150" y="433" class="copy">your article or story</text>
+  <text x="55" y="477" class="copy">Attention begins on your site.</text>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M275 330C298 330 298 305 315 295" stroke="#273149" stroke-width="11"/>
+    <path class="journey-line" d="M275 330C298 330 298 305 315 295" stroke="url(#journey)" stroke-width="2.5"/>
+    <path d="M550 315C569 315 572 295 590 285" stroke="#273149" stroke-width="11"/>
+    <path class="journey-line" d="M550 315C569 315 572 295 590 285" stroke="url(#journey)" stroke-width="2.5"/>
+  </g>
+
+  <text x="338" y="180" class="label" fill="#b7a4ff">WHAT THEY DO NEXT</text>
+  <g transform="translate(432 264)" color="#ff4d9d"><g class="action-person">
+    <circle cx="0" cy="-28" r="25" fill="url(#human)"/>
+    <circle cx="-8" cy="-32" r="2.2" fill="#090e1a"/><circle cx="8" cy="-32" r="2.2" fill="#090e1a"/>
+    <path d="M-8-22Q0-14 8-22" fill="none" stroke="#090e1a" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-31 45V13Q-31-5 0-5Q31-5 31 13V45Z" fill="url(#human)" opacity=".25"/>
+    <path d="M-31 45V13Q-31-5 0-5Q31-5 31 13V45" fill="none" stroke="#ff4d9d" stroke-width="3"/>
+    <path d="M-27 11-45-7M27 11 44-8" fill="none" stroke="#ff4d9d" stroke-width="6" stroke-linecap="round"/>
+  </g></g>
+  <g class="spark"><path d="M359 223v16M351 231h16" stroke="#00baff" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g class="spark delay"><path d="M504 250v16M496 258h16" stroke="#ff85be" stroke-width="2.5" stroke-linecap="round"/></g>
+
+  <g class="outcome">
+    <rect x="338" y="335" width="189" height="40" rx="10" fill="#00baff" fill-opacity=".07" stroke="#00baff" stroke-opacity=".25"/>
+    <circle cx="359" cy="355" r="10" fill="#00baff" fill-opacity=".15"/><path d="m354 355 4 4 7-8" fill="none" stroke="#00baff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="378" y="360" class="chip">Visited another site</text>
+  </g>
+  <g class="outcome two">
+    <rect x="338" y="387" width="189" height="40" rx="10" fill="#a88bff" fill-opacity=".07" stroke="#a88bff" stroke-opacity=".25"/>
+    <circle cx="359" cy="407" r="10" fill="#a88bff" fill-opacity=".15"/><path d="m354 407 4 4 7-8" fill="none" stroke="#b7a4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="378" y="412" class="chip">Completed a sign-up</text>
+  </g>
+  <g class="outcome three">
+    <rect x="338" y="439" width="189" height="40" rx="10" fill="#ff4d9d" fill-opacity=".07" stroke="#ff4d9d" stroke-opacity=".3"/>
+    <circle cx="359" cy="459" r="10" fill="#ff4d9d" fill-opacity=".15"/><path d="m354 459 4 4 7-8" fill="none" stroke="#ff85be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="378" y="464" class="chip">Made a purchase</text>
+  </g>
+
+  <text x="615" y="135" class="label" fill="#ff85be">SPONSOR-READY EVIDENCE</text>
+  <text x="615" y="174" class="title">Show where readers</text>
+  <text x="615" y="199" class="title">went next.</text>
+  <g>
+    <rect x="615" y="220" width="230" height="53" rx="11" fill="#17213a" stroke="#a88bff" stroke-opacity=".25"/>
+    <rect x="629" y="232" width="29" height="29" rx="6" fill="#a88bff" fill-opacity=".13" stroke="#a88bff" stroke-opacity=".5"/>
+    <path d="M636 241h15M636 247h15M636 253h10" stroke="#b7a4ff" stroke-width="2" stroke-linecap="round"/>
+    <text x="671" y="244" class="chip">People who read</text>
+    <text x="671" y="261" class="copy">your content subsequently:</text>
+  </g>
+  <g class="report-row">
+    <circle cx="632" cy="307" r="11" fill="#00baff" fill-opacity=".12" stroke="#00baff" stroke-opacity=".5"/>
+    <path d="m627 307 4 4 7-8" fill="none" stroke="#00baff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="653" y="312" class="chip">Visited another website</text>
+  </g>
+  <g class="report-row two">
+    <circle cx="632" cy="355" r="11" fill="#a88bff" fill-opacity=".12" stroke="#a88bff" stroke-opacity=".5"/>
+    <path d="m627 355 4 4 7-8" fill="none" stroke="#b7a4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="653" y="360" class="chip">Completed a sign-up</text>
+  </g>
+  <g class="report-row three">
+    <circle cx="632" cy="403" r="11" fill="#ff4d9d" fill-opacity=".12" stroke="#ff4d9d" stroke-opacity=".5"/>
+    <path d="m627 403 4 4 7-8" fill="none" stroke="#ff85be" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="653" y="408" class="chip">Made a purchase</text>
+  </g>
+  <g class="report-ready">
+    <rect x="615" y="441" width="230" height="36" rx="18" fill="#ff4d9d" fill-opacity=".12" stroke="#ff4d9d" stroke-opacity=".45"/>
+    <circle cx="635" cy="459" r="4" fill="#ff85be" filter="url(#glow)"/>
+    <text x="648" y="463" class="label" fill="#ff85be">READY FOR YOUR NEXT PITCH</text>
+  </g>
+
+  <g class="motion-only" filter="url(#glow)">
+    <circle r="5" fill="#ff85be"><animateMotion path="M275 330C298 330 298 305 315 295" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle r="5" fill="#ff4d9d"><animateMotion path="M550 315C569 315 572 295 590 285" dur="2.4s" begin="1.1s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <text x="450" y="568" text-anchor="middle" class="title" style="font-size:22px">Your stories travel further than your site.</text>
+  <text x="450" y="598" text-anchor="middle" class="copy" style="font-size:14px">Turn reader journeys into sponsor-ready evidence.</text>
+</svg>

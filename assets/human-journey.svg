@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Human Journey — real people, meaningful actions</title>
+  <desc id="desc">People see an ad or read content, their attention connects through a living pulse, and a happy person visits a website, signs up, and makes a purchase.</desc>
+  <defs>
+    <linearGradient id="human" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff85be"/>
+      <stop offset=".52" stop-color="#ff4d9d"/>
+      <stop offset="1" stop-color="#a88bff"/>
+    </linearGradient>
+    <linearGradient id="journey" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00baff"/>
+      <stop offset=".52" stop-color="#ff4d9d"/>
+      <stop offset="1" stop-color="#a88bff"/>
+    </linearGradient>
+    <radialGradient id="pinkHalo">
+      <stop stop-color="#ff4d9d" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#ff4d9d" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#ff4d9d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueHalo">
+      <stop stop-color="#00baff" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#00baff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#020617" flood-opacity=".5"/>
+    </filter>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <g id="small-person">
+      <circle cx="0" cy="-35" r="18" fill="currentColor"/>
+      <circle cx="-6" cy="-38" r="1.8" fill="#090e1a"/>
+      <circle cx="6" cy="-38" r="1.8" fill="#090e1a"/>
+      <path d="M-6-29Q0-23 6-29" fill="none" stroke="#090e1a" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-24 28V8Q-24-8 0-8Q24-8 24 8V28Z" fill="currentColor" opacity=".22"/>
+      <path d="M-24 28V8Q-24-8 0-8Q24-8 24 8V28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-20 3-34 20M20 3 34 20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <style>
+      .label { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 750; letter-spacing: 1.7px; }
+      .card-title { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 650; fill: #f8fafc; }
+      .card-copy { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 450; fill: #8c9bb5; }
+      .chip-copy { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 650; fill: #f8fafc; }
+      .human-line { stroke-dasharray: 5 13; animation: travel 3.2s linear infinite; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: ring 3s ease-out infinite; }
+      .pulse-ring.delay { animation-delay: 1.5s; }
+      .wave-bar { transform-box: fill-box; transform-origin: center; animation: wave 1.9s ease-in-out infinite; }
+      .wave-bar:nth-child(2) { animation-delay: -.25s; }
+      .wave-bar:nth-child(3) { animation-delay: -.5s; }
+      .wave-bar:nth-child(4) { animation-delay: -.75s; }
+      .wave-bar:nth-child(5) { animation-delay: -.5s; }
+      .wave-bar:nth-child(6) { animation-delay: -.25s; }
+      .human-breathe { animation: breathe 4.5s ease-in-out infinite; }
+      .happy-person { transform-box: fill-box; transform-origin: center bottom; animation: happyBounce 4s ease-in-out infinite; }
+      .spark { transform-box: fill-box; transform-origin: center; animation: sparkle 3.4s ease-in-out infinite; }
+      .spark.delay { animation-delay: -1.7s; }
+      .outcome-chip { transform-box: fill-box; transform-origin: center; animation: chipGlow 6s ease-in-out infinite; }
+      .outcome-chip.second { animation-delay: .7s; }
+      .outcome-chip.third { animation-delay: 1.4s; }
+      @keyframes travel { to { stroke-dashoffset: -72; } }
+      @keyframes ring { 0% { transform: scale(.78); opacity: .5; } 75%,100% { transform: scale(1.35); opacity: 0; } }
+      @keyframes wave { 0%,100% { transform: scaleY(.7); opacity: .65; } 50% { transform: scaleY(1.15); opacity: 1; } }
+      @keyframes breathe { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+      @keyframes happyBounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      @keyframes sparkle { 0%,100% { transform: scale(.8) rotate(0); opacity: .45; } 50% { transform: scale(1.2) rotate(20deg); opacity: 1; } }
+      @keyframes chipGlow { 0%,70%,100% { transform: scale(1); opacity: .78; } 8%,20% { transform: scale(1.035); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .human-line, .pulse-ring, .wave-bar, .human-breathe, .happy-person, .spark, .outcome-chip { animation: none; }
+        .motion-only { display: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" fill="#090e1a"/>
+  <ellipse cx="210" cy="370" rx="410" ry="390" fill="url(#blueHalo)"/>
+  <ellipse cx="650" cy="445" rx="390" ry="360" fill="url(#pinkHalo)"/>
+  <ellipse cx="1030" cy="350" rx="300" ry="320" fill="url(#pinkHalo)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="52" y="42" width="314" height="38" rx="19" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".32"/>
+  </g>
+  <circle cx="75" cy="61" r="4" fill="#ff4d9d" filter="url(#glow)"/>
+  <text x="91" y="66" class="label" fill="#ff85be">HUMAN ATTENTION / ATTRIBUTION</text>
+  <text x="1148" y="66" text-anchor="end" class="label" fill="#71809e">REAL PEOPLE. REAL JOURNEYS.</text>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M375 285C445 285 452 397 518 428" stroke="#273149" stroke-width="14"/>
+    <path d="M375 615C445 615 452 503 518 472" stroke="#273149" stroke-width="14"/>
+    <path d="M682 450C745 450 765 420 825 400" stroke="#273149" stroke-width="14"/>
+    <path class="human-line" d="M375 285C445 285 452 397 518 428" stroke="url(#journey)" stroke-width="3"/>
+    <path class="human-line" d="M375 615C445 615 452 503 518 472" stroke="url(#journey)" stroke-width="3"/>
+    <path class="human-line" d="M682 450C745 450 765 420 825 400" stroke="url(#human)" stroke-width="3"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="45" y="170" width="330" height="230" rx="24" fill="#111a2e" stroke="#00baff" stroke-opacity=".3"/>
+    <rect x="45" y="500" width="330" height="230" rx="24" fill="#111a2e" stroke="#a88bff" stroke-opacity=".3"/>
+    <rect x="825" y="170" width="330" height="560" rx="24" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".38"/>
+  </g>
+
+  <text x="75" y="208" class="label" fill="#00baff">AD ATTENTION</text>
+  <g transform="translate(111 296)" color="#00baff"><use href="#small-person"/></g>
+  <g>
+    <rect x="165" y="235" width="165" height="105" rx="12" fill="#17213a" stroke="#00baff" stroke-opacity=".5"/>
+    <circle cx="182" cy="252" r="3" fill="#00baff" opacity=".7"/>
+    <path d="M192 252h40" stroke="#71809e" stroke-width="4" stroke-linecap="round"/>
+    <rect x="183" y="269" width="63" height="52" rx="7" fill="#00baff" opacity=".14"/>
+    <path d="m193 307 15-15 12 10 15-20" fill="none" stroke="#00baff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M263 276h48M263 289h38" stroke="#a3b1c8" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+    <rect x="263" y="303" width="45" height="15" rx="7.5" fill="#00baff" opacity=".75"/>
+  </g>
+  <text x="75" y="374" class="card-title">A person saw an ad</text>
+
+  <text x="75" y="538" class="label" fill="#b7a4ff">CONTENT ATTENTION</text>
+  <g transform="translate(111 626)" color="#a88bff"><use href="#small-person"/></g>
+  <g>
+    <rect x="174" y="558" width="139" height="111" rx="10" fill="#17213a" stroke="#a88bff" stroke-opacity=".55"/>
+    <rect x="174" y="558" width="139" height="25" rx="10" fill="#a88bff" opacity=".12"/>
+    <circle cx="191" cy="571" r="3" fill="#b7a4ff"/>
+    <path d="M190 600h74M190 615h93M190 630h84M190 645h53" stroke="#a3b1c8" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/>
+    <path d="M286 598v49" stroke="#a88bff" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+  </g>
+  <text x="75" y="704" class="card-title">A person read content</text>
+
+  <circle class="human-breathe" cx="600" cy="450" r="106" fill="#ff4d9d" opacity=".12" filter="url(#softGlow)"/>
+  <circle class="pulse-ring" cx="600" cy="450" r="86" fill="none" stroke="#ff4d9d" stroke-width="1.5"/>
+  <circle class="pulse-ring delay" cx="600" cy="450" r="86" fill="none" stroke="#a88bff" stroke-width="1"/>
+  <circle cx="600" cy="450" r="88" fill="#111a2e" stroke="url(#human)" stroke-width="2"/>
+  <circle cx="600" cy="450" r="75" fill="#0d1424" stroke="#ff4d9d" stroke-opacity=".13"/>
+  <g fill="url(#human)" filter="url(#glow)">
+    <rect class="wave-bar" x="552" y="432" width="9" height="36" rx="4.5"/>
+    <rect class="wave-bar" x="568" y="419" width="9" height="62" rx="4.5"/>
+    <rect class="wave-bar" x="584" y="404" width="9" height="92" rx="4.5"/>
+    <rect class="wave-bar" x="600" y="390" width="9" height="120" rx="4.5"/>
+    <rect class="wave-bar" x="616" y="404" width="9" height="92" rx="4.5"/>
+    <rect class="wave-bar" x="632" y="419" width="9" height="62" rx="4.5"/>
+    <rect class="wave-bar" x="648" y="432" width="9" height="36" rx="4.5"/>
+  </g>
+  <text x="600" y="571" text-anchor="middle" class="label" fill="#ff85be">THE HUMAN SIGNAL</text>
+  <text x="600" y="598" text-anchor="middle" class="card-copy">Attention connected to action</text>
+
+  <text x="855" y="208" class="label" fill="#ff85be">MEANINGFUL ACTIONS</text>
+  <g class="happy-person">
+    <rect x="875" y="238" width="230" height="205" rx="18" fill="#17213a" stroke="#ff4d9d" stroke-opacity=".28"/>
+    <circle cx="894" cy="257" r="3" fill="#ff85be"/>
+    <circle cx="906" cy="257" r="3" fill="#a88bff"/>
+    <circle cx="918" cy="257" r="3" fill="#00baff"/>
+    <path d="M951 257h63" stroke="#71809e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M915 289h150M915 308h95" stroke="#71809e" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/>
+
+    <path d="M941 397Q900 390 889 346" fill="none" stroke="#ff4d9d" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="888" cy="340" r="9" fill="#ff85be"/>
+    <path d="M1028 397Q1062 406 1074 438" fill="none" stroke="#ff4d9d" stroke-width="12" stroke-linecap="round"/>
+    <path d="M929 466V402Q929 366 984 366Q1039 366 1039 402V466Z" fill="url(#human)" opacity=".25"/>
+    <path d="M929 466V402Q929 366 984 366Q1039 366 1039 402V466" fill="none" stroke="url(#human)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="984" cy="337" r="42" fill="url(#human)"/>
+    <circle cx="969" cy="330" r="3.5" fill="#090e1a"/>
+    <circle cx="999" cy="330" r="3.5" fill="#090e1a"/>
+    <path d="M968 348Q984 363 1000 348" fill="none" stroke="#090e1a" stroke-width="4" stroke-linecap="round"/>
+
+    <g transform="translate(1080 447)">
+      <path d="M-24-15h48l-4 49h-40Z" fill="#ff4d9d" fill-opacity=".2" stroke="#ff85be" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-12-15v-8Q-12-34 0-34Q12-34 12-23v8" fill="none" stroke="#ff85be" stroke-width="3"/>
+      <path d="m-9 7 7 7L10-3" fill="none" stroke="#ff85be" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <g class="spark" fill="#00baff">
+    <path d="M866 293v18M857 302h18" stroke="#00baff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1104" cy="294" r="5"/>
+  </g>
+  <g class="spark delay" fill="#ff85be">
+    <path d="M1110 342v20M1100 352h20" stroke="#ff85be" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="875" cy="390" r="5"/>
+  </g>
+
+  <g class="outcome-chip">
+    <rect x="855" y="505" width="270" height="52" rx="12" fill="#00baff" fill-opacity=".07" stroke="#00baff" stroke-opacity=".25"/>
+    <circle cx="883" cy="531" r="13" fill="#00baff" fill-opacity=".15" stroke="#00baff" stroke-opacity=".7"/>
+    <path d="m877 531 4 4 8-9" fill="none" stroke="#00baff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="908" y="537" class="chip-copy">Visited a website</text>
+  </g>
+  <g class="outcome-chip second">
+    <rect x="855" y="573" width="270" height="52" rx="12" fill="#a88bff" fill-opacity=".07" stroke="#a88bff" stroke-opacity=".25"/>
+    <circle cx="883" cy="599" r="13" fill="#a88bff" fill-opacity=".15" stroke="#a88bff" stroke-opacity=".7"/>
+    <path d="m877 599 4 4 8-9" fill="none" stroke="#b7a4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="908" y="605" class="chip-copy">Completed a sign-up</text>
+  </g>
+  <g class="outcome-chip third">
+    <rect x="855" y="641" width="270" height="52" rx="12" fill="#ff4d9d" fill-opacity=".07" stroke="#ff4d9d" stroke-opacity=".3"/>
+    <circle cx="883" cy="667" r="13" fill="#ff4d9d" fill-opacity=".15" stroke="#ff4d9d" stroke-opacity=".7"/>
+    <path d="m877 667 4 4 8-9" fill="none" stroke="#ff85be" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="908" y="673" class="chip-copy">Made a purchase</text>
+  </g>
+
+  <g class="motion-only" filter="url(#glow)">
+    <circle r="7" fill="#ff85be">
+      <animateMotion path="M375 285C445 285 452 397 518 428" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="#ff85be">
+      <animateMotion path="M375 615C445 615 452 503 518 472" dur="3.2s" begin=".9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="8" fill="#ff4d9d">
+      <animateMotion path="M682 450C745 450 765 420 825 400" dur="2.1s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g transform="translate(600 829)">
+    <circle cx="-260" cy="-5" r="4" fill="#00baff"/>
+    <circle cx="-246" cy="-5" r="4" fill="#a88bff"/>
+    <circle cx="-232" cy="-5" r="4" fill="#ff4d9d"/>
+    <text x="20" y="0" text-anchor="middle" class="label" fill="#c0cbdd">REAL PEOPLE. MEANINGFUL ACTIONS.</text>
+  </g>
+</svg>

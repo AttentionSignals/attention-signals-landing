@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e1a">
+  <title>Publisher Animation Concepts | Attention Signals</title>
+  <style>
+    :root { --bg:#090e1a; --surface:#111a2e; --text:#f8fafc; --muted:#a3b1c8; --line:rgba(114,134,184,.18); --cyan:#00baff; --pink:#ff4d9d; --violet:#a88bff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; height: auto; }
+    .container { width: min(1280px, calc(100% - 48px)); margin: 0 auto; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 82px; border-bottom: 1px solid var(--line); }
+    .brand { font-size: 20px; font-weight: 750; }
+    .brand span { color: var(--pink); }
+    .back { color: var(--muted); font-size: 14px; }
+    .back:hover { color: var(--cyan); }
+    main { padding: 62px 0 80px; }
+    .eyebrow { margin: 0 0 14px; color: var(--cyan); font-size: 11px; font-weight: 750; letter-spacing: 1.8px; text-transform: uppercase; }
+    h1 { max-width: 820px; margin: 0 0 18px; font-size: clamp(36px, 4.5vw, 56px); line-height: 1.05; letter-spacing: -2px; }
+    .intro { max-width: 800px; margin: 0 0 42px; color: var(--muted); font-size: 17px; line-height: 1.65; }
+    .comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    figure { min-width: 0; margin: 0; padding: 20px; border: 1px solid var(--line); border-radius: 20px; background: rgba(17,26,46,.62); }
+    figure.story { border-color: rgba(0,186,255,.3); }
+    figure.sponsor { border-color: rgba(255,77,157,.38); box-shadow: 0 24px 70px rgba(255,77,157,.06); }
+    figcaption { padding: 4px 4px 18px; }
+    .version { display: block; margin-bottom: 8px; color: var(--cyan); font-size: 11px; font-weight: 750; letter-spacing: 1.5px; text-transform: uppercase; }
+    .sponsor .version { color: #ff85be; }
+    h2 { margin: 0 0 8px; font-size: 23px; letter-spacing: -.5px; }
+    figcaption p { min-height: 42px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .art { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; }
+    .benefit { display: flex; gap: 9px; align-items: flex-start; margin: 16px 4px 2px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .benefit::before { content: "✓"; color: var(--pink); font-weight: 800; }
+    .note { margin: 28px 0 0; color: var(--muted); font-size: 13px; line-height: 1.65; text-align: center; }
+    @media (max-width: 850px) {
+      .comparison { grid-template-columns: 1fr; }
+      header { min-height: 72px; }
+      main { padding-top: 42px; }
+      figcaption p { min-height: 0; }
+    }
+    @media (max-width: 520px) {
+      .container { width: calc(100% - 32px); }
+      .brand { font-size: 17px; }
+      .back { font-size: 12px; }
+      figure { padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="/">Attention <span>Signals</span></a>
+      <a class="back" href="/#publishers">← Back to publisher section</a>
+    </header>
+    <main>
+      <p class="eyebrow">Publisher animation concepts</p>
+      <h1>Show the value that continues beyond the page.</h1>
+      <p class="intro">Two approaches to the same product story: one celebrates the reader journey, while the other focuses on the commercial conversation that audience evidence makes possible.</p>
+      <div class="comparison">
+        <figure class="story">
+          <figcaption>
+            <span class="version">Concept one · Editorial impact</span>
+            <h2>The Story Continues</h2>
+            <p>A reader discovers your story, takes meaningful actions elsewhere, and the journey becomes sponsor-ready evidence.</p>
+          </figcaption>
+          <div class="art"><img src="assets/publisher-story-continues.svg" width="900" height="650" alt="The Story Continues animation: a reader journey becomes sponsor-ready evidence"></div>
+          <div class="benefit">Connects editorial pride, human attention, and measurable audience behavior.</div>
+        </figure>
+        <figure class="sponsor">
+          <figcaption>
+            <span class="version">Concept two · Commercial proof</span>
+            <h2>The Sponsor Conversation</h2>
+            <p>A publisher brings clear content-to-outcome evidence to a sponsor, supporting a stronger value conversation.</p>
+          </figcaption>
+          <div class="art"><img src="assets/publisher-sponsor-conversation.svg" width="900" height="650" alt="The Sponsor Conversation animation: a publisher presents audience outcome evidence to a sponsor"></div>
+          <div class="benefit">Directly connects Attention Signals to content sales, renewals, and upsells.</div>
+        </figure>
+      </div>
+      <p class="note">Both concepts use real human moments, gentle celebratory movement, and sponsor-ready evidence. Reduced-motion preferences are honored.</p>
+    </main>
+  </div>
+</body>
+</html>
