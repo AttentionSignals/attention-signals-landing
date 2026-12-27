@@ -294,7 +294,7 @@
           <div class="hero-note"><span class="dot"></span>Software-only attribution for advertisers and publishers. Managed display for agencies.</div>
         </div>
         <figure class="hero-art">
-          <img src="assets/human-journey.svg" width="1200" height="900" alt="People see an ad or read content, then visit a website, complete a sign-up, or make a purchase, connected by the Attention Signals human pulse." fetchpriority="high">
+          <img src="assets/human-journey.svg" data-dark-src="assets/human-journey.svg" data-light-src="assets/human-journey-light.svg" width="1200" height="900" alt="People see an ad or read content, then visit a website, complete a sign-up, or make a purchase, connected by the Attention Signals human pulse." fetchpriority="high">
           <figcaption>Real people. Meaningful actions. One connected customer journey.</figcaption>
         </figure>
       </div>
@@ -377,8 +377,8 @@
         </div>
         <figure class="impact-art">
           <picture>
-            <source media="(max-width: 680px)" srcset="assets/publisher-story-continues-mobile.svg" width="600" height="1100">
-            <img src="assets/publisher-story-continues.svg" width="900" height="650" alt="A person reads a sponsored story on your publication and subsequently visits another website, signs up, or purchases. The journey becomes sponsor-ready evidence." loading="lazy">
+            <source media="(max-width: 680px)" srcset="assets/publisher-story-continues-mobile.svg" data-dark-srcset="assets/publisher-story-continues-mobile.svg" data-light-srcset="assets/publisher-story-continues-mobile-light.svg" width="600" height="1100">
+            <img src="assets/publisher-story-continues.svg" data-dark-src="assets/publisher-story-continues.svg" data-light-src="assets/publisher-story-continues-light.svg" width="900" height="650" alt="A person reads a sponsored story on your publication and subsequently visits another website, signs up, or purchases. The journey becomes sponsor-ready evidence." loading="lazy">
           </picture>
         </figure>
         <ol class="impact-steps">
@@ -419,7 +419,7 @@
             <div class="hero-note"><span class="dot"></span>Compliance-aware campaign operations. Managed media execution. View-through attribution on every campaign.</div>
           </div>
           <figure class="hero-art">
-            <img src="assets/partner-clear-path.png" width="1200" height="900" alt="A clear path through market, creative, supply, audience, and campaign setup requirements to a live campaign." loading="lazy">
+            <img src="assets/partner-clear-path.png" data-dark-src="assets/partner-clear-path.png" data-light-src="assets/partner-clear-path-light.png" width="1200" height="900" alt="A clear path through market, creative, supply, audience, and campaign setup requirements to a live campaign." loading="lazy">
             <figcaption>From campaign opportunity to launch, with regulatory and platform requirements addressed along the way.</figcaption>
           </figure>
         </div>
@@ -450,7 +450,7 @@
           <p class="section-copy">Regulatory and platform-policy obstacles can decide whether a campaign launches, where it runs, and how it performs. Attention Signals works through those requirements with you as part of onboarding, setup, and managed delivery.</p>
         </div>
         <div class="agency-compliance-layout">
-          <figure class="agency-compliance-art"><img src="assets/partner-compliance.png" width="800" height="600" alt="Advertiser, market, creative, and supply requirements aligned into a compliance-checked delivery plan." loading="lazy"></figure>
+          <figure class="agency-compliance-art"><img src="assets/partner-compliance.png" data-dark-src="assets/partner-compliance.png" data-light-src="assets/partner-compliance-light.png" width="800" height="600" alt="Advertiser, market, creative, and supply requirements aligned into a compliance-checked delivery plan." loading="lazy"></figure>
           <div class="cards agency-compliance-cards">
             <article class="card"><div class="icon">CR</div><h3>Campaign &amp; Creative Review</h3><p>We assess advertiser, market, creative, and landing-page requirements before activation so regulatory issues surface early.</p></article>
             <article class="card"><div class="icon">AG</div><h3>Audience &amp; Geographic Controls</h3><p>We account for location, audience, and targeting restrictions when building the campaign and selecting delivery settings.</p></article>
@@ -470,7 +470,7 @@
         </div>
         <div class="agency-attribution-grid">
           <article class="agency-panel agency-path agency-path-with-art">
-            <div class="agency-path-visual"><img src="assets/partner-attribution.png" width="800" height="600" alt="View-through attribution connecting ad exposure to visits and customer outcomes." loading="lazy"></div>
+            <div class="agency-path-visual"><img src="assets/partner-attribution.png" data-dark-src="assets/partner-attribution.png" data-light-src="assets/partner-attribution-light.png" width="800" height="600" alt="View-through attribution connecting ad exposure to visits and customer outcomes." loading="lazy"></div>
             <div class="agency-path-tag">Included by default</div>
             <h3>From ad exposure to customer action</h3>
             <p>Attention Signals impression and site measurement connect served ads to subsequent visits, sign-ups, transactions, and revenue.</p>
@@ -625,9 +625,13 @@
       const label = toggle.querySelector('.theme-toggle-label');
       const systemTheme = window.matchMedia('(prefers-color-scheme: light)');
       const themeColor = document.querySelector('meta[name="theme-color"]');
+      const themedImages = document.querySelectorAll('[data-dark-src][data-light-src]');
+      const themedSources = document.querySelectorAll('[data-dark-srcset][data-light-srcset]');
       const applyTheme = theme => {
         root.dataset.theme = theme;
         themeColor.content = theme === 'light' ? '#f5f7fb' : '#090e1a';
+        themedImages.forEach(image => { image.src = theme === 'light' ? image.dataset.lightSrc : image.dataset.darkSrc; });
+        themedSources.forEach(source => { source.srcset = theme === 'light' ? source.dataset.lightSrcset : source.dataset.darkSrcset; });
         const nextTheme = theme === 'light' ? 'dark' : 'light';
         const action = `Switch to ${nextTheme} theme`;
         toggle.setAttribute('aria-label', action);
