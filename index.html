@@ -7,8 +7,18 @@
   <meta name="theme-color" content="#090e1a">
   <title>Attention Signals | Human Attention &amp; Attribution</title>
   <link rel="icon" href="assets/attention-signals-favicon.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      const systemTheme = window.matchMedia('(prefers-color-scheme: light)');
+      let savedTheme;
+      try { savedTheme = localStorage.getItem('attention-signals-theme'); } catch {}
+      const theme = ['light', 'dark'].includes(savedTheme) ? savedTheme : (systemTheme.matches ? 'light' : 'dark');
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f5f7fb' : '#090e1a';
+    })();
+  </script>
   <style>
-    :root { --bg:#090e1a; --surface:#111a2e; --surface-2:#17213a; --text:#f8fafc; --muted:#a3b1c8; --subtle:#71809e; --line:rgba(114,134,184,.18); --cyan:#00baff; --violet:#7240e9; --lavender:#b7a4ff; --pink:#ff4d9d; --green:#86efac; }
+    :root { color-scheme: dark; --bg:#090e1a; --surface:#111a2e; --surface-2:#17213a; --text:#f8fafc; --muted:#a3b1c8; --subtle:#71809e; --line:rgba(114,134,184,.18); --cyan:#00baff; --violet:#7240e9; --lavender:#b7a4ff; --pink:#ff4d9d; --green:#86efac; }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
@@ -34,6 +44,12 @@
     .button-secondary { border-color: rgba(148,163,184,.3); background: rgba(17,26,46,.65); color: var(--text); }
     .button-secondary:hover { border-color: var(--cyan); }
     .button-small { min-height: 40px; padding: 0 15px; font-size: 13px; }
+    .theme-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: transparent; color: var(--muted); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: color .18s ease, border-color .18s ease, background .18s ease; }
+    .theme-toggle:hover { border-color: var(--cyan); color: var(--text); }
+    :root[data-theme="light"] .theme-toggle { background: rgba(255,255,255,.65); }
+    .theme-icon { width: 16px; height: 16px; flex: 0 0 auto; }
+    .theme-icon-moon, :root[data-theme="light"] .theme-icon-sun { display: none; }
+    :root[data-theme="light"] .theme-icon-moon { display: block; }
     .hero { position: relative; overflow: hidden; }
     .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 82% 15%, rgba(114,64,233,.2), transparent 40%), radial-gradient(ellipse at 22% 85%, rgba(0,186,255,.1), transparent 42%); }
     .hero-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 82px 0 76px; }
@@ -124,12 +140,72 @@
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; color: var(--subtle); font-size: 12px; }
     .footer-links { display: flex; gap: 22px; }
     .footer-links a:hover { color: var(--cyan); }
+    .agency-hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .agency-hero-copy { margin-bottom: 30px; }
+    .agency-cards { grid-template-columns: repeat(4, 1fr); }
+    .agency-compliance { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 10% 40%, rgba(114,64,233,.08), transparent 45%); }
+    .agency-compliance-layout { display: grid; grid-template-columns: .92fr 1.08fr; gap: 24px; align-items: center; }
+    .agency-compliance-cards { grid-template-columns: repeat(2, 1fr); }
+    .agency-compliance-art { margin: 0; overflow: hidden; border: 1px solid rgba(0,186,255,.2); border-radius: 20px; box-shadow: 0 25px 65px rgba(0,0,0,.25); }
+    .agency-compliance-art img { width: 100%; }
+    .agency-attribution { border-bottom: 1px solid var(--line); background: linear-gradient(180deg, rgba(114,64,233,.06), transparent); }
+    .agency-attribution-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; align-items: start; }
+    .agency-panel { border: 1px solid rgba(114,64,233,.26); border-radius: 20px; background: rgba(12,18,35,.92); box-shadow: 0 30px 80px rgba(0,0,0,.3); }
+    .agency-path { padding: 28px; }
+    .agency-path-with-art { overflow: hidden; }
+    .agency-path-visual { margin: -28px -28px 25px; border-bottom: 1px solid var(--line); }
+    .agency-path-visual img { width: 100%; }
+    .agency-path-tag { color: var(--cyan); font-size: 10px; font-weight: 750; letter-spacing: 1.4px; text-transform: uppercase; }
+    .agency-path h3 { margin: 12px 0; font-size: 25px; letter-spacing: -.6px; }
+    .agency-path p { color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .agency-path-flow { display: flex; align-items: center; gap: 9px; margin: 22px 0; color: #dbeafe; font-size: 11px; font-weight: 650; }
+    .agency-path-flow span { padding: 8px 9px; border: 1px solid var(--line); border-radius: 7px; background: rgba(30,41,59,.5); }
+    .agency-path-flow b { color: var(--pink); }
+    .agency-products { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .agency-product { padding: 7px 10px; border-radius: 6px; background: rgba(0,186,255,.08); color: var(--cyan); font-size: 10px; font-weight: 650; }
+    .agency-geo .agency-product { background: rgba(114,64,233,.09); color: var(--lavender); }
+    .agency-geo .agency-path-tag { color: var(--lavender); }
+    .agency-fit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .agency-fit-list { display: grid; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; }
+    .agency-fit-list li { position: relative; padding-left: 22px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .agency-fit-list li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+    .agency-fit-note { max-width: 780px; margin: 24px auto 0; color: var(--muted); font-size: 14px; line-height: 1.65; text-align: center; }
+    .agency-referral { padding-top: 0; }
+    .agency-referral-box { display: flex; align-items: center; justify-content: space-between; gap: 36px; padding: 38px; border: 1px solid rgba(114,64,233,.3); border-radius: 18px; background: linear-gradient(120deg, rgba(114,64,233,.12), rgba(0,186,255,.06)); }
+    .agency-referral-copy { max-width: 760px; }
+    .agency-referral-box h2 { margin-bottom: 12px; font-size: clamp(28px, 3vw, 38px); }
+    .agency-referral-box p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .agency-referral-box .button { flex: 0 0 auto; }
+    :root[data-theme="light"] { color-scheme: light; --bg:#f5f7fb; --surface:#ffffff; --surface-2:#e9eff7; --text:#142033; --muted:#46566d; --subtle:#58677c; --line:rgba(42,64,96,.17); --cyan:#00749f; --violet:#6534c6; --lavender:#6540b7; --pink:#c12467; --green:#16784a; }
+    :root[data-theme="light"] .attention-wordmark span { background: linear-gradient(135deg, var(--cyan), var(--violet)); -webkit-background-clip: text; background-clip: text; }
+    :root[data-theme="light"] .attention-tagline, :root[data-theme="light"] .attribution-text { color: var(--muted); }
+    :root[data-theme="light"] .button-primary { box-shadow: 0 12px 30px rgba(193,36,103,.16); }
+    :root[data-theme="light"] .button-primary:hover { background: #a91d54; }
+    :root[data-theme="light"] .button-secondary { border-color: rgba(42,64,96,.24); background: rgba(255,255,255,.78); }
+    :root[data-theme="light"] .hero-art img, :root[data-theme="light"] .impact-art { border-color: rgba(42,64,96,.2); box-shadow: 0 24px 60px rgba(42,64,96,.16); }
+    :root[data-theme="light"] .dot { box-shadow: 0 0 12px rgba(22,120,74,.25); }
+    :root[data-theme="light"] .product, :root[data-theme="light"] .card { background: rgba(255,255,255,.82); }
+    :root[data-theme="light"] .agency-compliance { background: radial-gradient(ellipse at 10% 40%, rgba(101,52,198,.07), transparent 45%); }
+    :root[data-theme="light"] .agency-compliance-art { border-color: rgba(42,64,96,.2); box-shadow: 0 24px 60px rgba(42,64,96,.16); }
+    :root[data-theme="light"] .agency-attribution { background: linear-gradient(180deg, rgba(101,52,198,.05), transparent); }
+    :root[data-theme="light"] .agency-panel { background: rgba(255,255,255,.88); box-shadow: 0 24px 60px rgba(42,64,96,.14); }
+    :root[data-theme="light"] .agency-path-flow { color: var(--text); }
+    :root[data-theme="light"] .agency-path-flow span { background: rgba(255,255,255,.75); }
+    :root[data-theme="light"] .impact-section { background: radial-gradient(ellipse at 10% 40%, rgba(101,52,198,.07), transparent 45%), rgba(255,255,255,.5); }
+    :root[data-theme="light"] .cta-box { background: radial-gradient(ellipse at 85% 15%, rgba(101,52,198,.1), transparent 45%), radial-gradient(ellipse at 15% 100%, rgba(0,116,159,.08), transparent 45%), #ffffff; }
     @media (max-width: 1100px) {
       .attention-symbol { width: 54px; }
       .attention-wordmark { font-size: 24px; }
       .attention-tagline { font-size: 11px; }
+      .nav-links { gap: 20px; }
+      .theme-toggle { width: 40px; padding: 0; }
+      .theme-toggle-label { display: none; }
     }
     @media (max-width: 980px) {
+      .nav-links a:not(.button) { display: none; }
+      .agency-hero-grid, .agency-compliance-layout { grid-template-columns: 1fr; }
+      .agency-cards { grid-template-columns: repeat(2, 1fr); }
+      .agency-compliance-art { max-width: 720px; }
       .hero-grid { grid-template-columns: 1fr; gap: 45px; padding-top: 65px; }
       .hero-copy { max-width: 680px; }
       .hero-art, .impact-art { max-width: 720px; }
@@ -138,8 +214,8 @@
       .steps { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 800px) {
-      .nav-links a:not(.button) { display: none; }
       .cards { grid-template-columns: 1fr; }
+      .agency-referral-box { align-items: flex-start; flex-direction: column; }
     }
     @media (max-width: 680px) {
       .container { width: min(100% - 32px, 1140px); }
@@ -155,6 +231,12 @@
       .trust { line-height: 1.8; }
       section { padding: 64px 0; }
       .product-grid, .steps { grid-template-columns: 1fr; }
+      .agency-attribution-grid, .agency-fit-grid { grid-template-columns: 1fr; }
+      .agency-path { padding: 22px; }
+      .agency-path-visual { margin: -22px -22px 22px; }
+      .agency-path-flow { flex-wrap: wrap; }
+      .agency-referral-box { padding: 28px 22px; }
+      .agency-referral-box .button { width: 100%; }
       .impact-head { margin-bottom: 26px; }
       .impact-art { border-radius: 14px; }
       .impact-steps { grid-template-columns: 1fr; gap: 22px; }
@@ -185,9 +267,14 @@
       <div class="nav-links">
         <a href="#advertisers">Advertisers</a>
         <a href="#publishers">For Publishers</a>
-        <a href="https://attentionsignals.github.io/channel-partner-landing/">For Agencies</a>
+        <a href="#agencies">For Agencies</a>
         <a href="#how-it-works">How it works</a>
         <a href="#faq">FAQ</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme" title="Switch to light theme">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path></svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path></svg>
+          <span class="theme-toggle-label">Light mode</span>
+        </button>
         <a class="button button-primary button-small" href="mailto:morgan@attentionsignals.io?subject=Attention%20Signals">Let’s Talk <span aria-hidden="true">→</span></a>
       </div>
     </nav>
@@ -253,7 +340,7 @@
               <li>Compliance-aware managed-media operations.</li>
               <li>View-through attribution included on every campaign.</li>
             </ul>
-            <a href="https://attentionsignals.github.io/channel-partner-landing/">Explore Attention Signals for Agencies <span aria-hidden="true">→</span></a>
+            <a href="#agencies">Explore Attention Signals for Agencies <span aria-hidden="true">→</span></a>
           </article>
         </div>
         <p class="family-note"><strong>One connected offering.</strong> Measurement software for advertisers and publishers, plus the operating team, DSP, and client platform for agencies.</p>
@@ -318,6 +405,155 @@
       </div>
     </section>
 
+    <section class="agency-section" id="agencies">
+      <div class="container">
+        <div class="agency-hero-grid">
+          <div>
+            <div class="eyebrow">Attention Signals for Agencies / Regulated advertising partnerships</div>
+            <h2>We run the media. <span>You grow the agency.</span></h2>
+            <p class="section-copy agency-hero-copy">A white-label platform and managed display service for channel partners serving regulated businesses. Give clients self-service reporting and campaign visibility while Attention Signals navigates regulatory requirements and manages spend, delivery, pacing, and optimization through our DSP and supply connections.</p>
+            <div class="actions">
+              <a class="button button-primary" href="mailto:morgan@attentionsignals.io?subject=Managed%20display%20partner%20call">Partner with Us! <span aria-hidden="true">→</span></a>
+              <a class="button button-secondary" href="#agency-platform">Explore the partner platform</a>
+            </div>
+            <div class="hero-note"><span class="dot"></span>Compliance-aware campaign operations. Managed media execution. View-through attribution on every campaign.</div>
+          </div>
+          <figure class="hero-art">
+            <img src="assets/partner-clear-path.png" width="1200" height="900" alt="A clear path through market, creative, supply, audience, and campaign setup requirements to a live campaign." loading="lazy">
+            <figcaption>From campaign opportunity to launch, with regulatory and platform requirements addressed along the way.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="agency-platform">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">The channel partner model</div>
+          <h2>Your white-label platform. <span>Our media team and DSP.</span></h2>
+          <p class="section-copy">Offer clients a branded self-service experience for campaign requests, visibility, and reporting. Behind it, Attention Signals manages compliance review, media, spend, delivery, and optimization as an extension of your agency.</p>
+        </div>
+        <div class="cards agency-cards">
+          <article class="card"><div class="icon">WP</div><h3>White-Label Platform</h3><p>Branded client experiences, campaign requests, reporting, and multi-tenant workflows give clients self-service access under your agency’s brand.</p></article>
+          <article class="card"><div class="icon">MD</div><h3>Managed Display</h3><p>Attention Signals plans and runs campaigns through our DSP and supply connections, managing budgets, spend, pacing, and delivery for your clients.</p></article>
+          <article class="card"><div class="icon">CO</div><h3>Compliance Operations</h3><p>Our team helps navigate regulatory and platform-policy requirements across creative, targeting, supply, campaign setup, and ongoing delivery.</p></article>
+          <article class="card"><div class="icon">VT</div><h3>View-Through Attribution</h3><p>Included on every campaign. Connect ad exposure to subsequent visits, sign-ups, transactions, and revenue with transparent, client-ready reporting.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="agency-compliance" id="agency-compliance">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Compliance-aware managed display</div>
+          <h2>Regulated advertising is complex. <span>We help you navigate it.</span></h2>
+          <p class="section-copy">Regulatory and platform-policy obstacles can decide whether a campaign launches, where it runs, and how it performs. Attention Signals works through those requirements with you as part of onboarding, setup, and managed delivery.</p>
+        </div>
+        <div class="agency-compliance-layout">
+          <figure class="agency-compliance-art"><img src="assets/partner-compliance.png" width="800" height="600" alt="Advertiser, market, creative, and supply requirements aligned into a compliance-checked delivery plan." loading="lazy"></figure>
+          <div class="cards agency-compliance-cards">
+            <article class="card"><div class="icon">CR</div><h3>Campaign &amp; Creative Review</h3><p>We assess advertiser, market, creative, and landing-page requirements before activation so regulatory issues surface early.</p></article>
+            <article class="card"><div class="icon">AG</div><h3>Audience &amp; Geographic Controls</h3><p>We account for location, audience, and targeting restrictions when building the campaign and selecting delivery settings.</p></article>
+            <article class="card"><div class="icon">SP</div><h3>Supply &amp; Platform Policies</h3><p>We navigate DSP, exchange, and publisher requirements and align supply selection with the campaign’s regulatory needs.</p></article>
+            <article class="card"><div class="icon">TO</div><h3>Transparent Operations</h3><p>You get clear communication about requirements, launch decisions, delivery, spend, and performance throughout the campaign.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="agency-attribution" id="agency-attribution">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Included on every campaign</div>
+          <h2>See what your campaigns <span>contributed.</span></h2>
+          <p class="section-copy">Every Attention Signals-managed display campaign includes view-through attribution. We connect ad exposure to downstream site activity and customer outcomes, then make delivery and performance visible to you and your clients.</p>
+        </div>
+        <div class="agency-attribution-grid">
+          <article class="agency-panel agency-path agency-path-with-art">
+            <div class="agency-path-visual"><img src="assets/partner-attribution.png" width="800" height="600" alt="View-through attribution connecting ad exposure to visits and customer outcomes." loading="lazy"></div>
+            <div class="agency-path-tag">Included by default</div>
+            <h3>From ad exposure to customer action</h3>
+            <p>Attention Signals impression and site measurement connect served ads to subsequent visits, sign-ups, transactions, and revenue.</p>
+            <p>Measurement is part of the managed display service, with transparent reporting for every campaign.</p>
+            <div class="agency-products"><span class="agency-product">Sessions</span><span class="agency-product">Sign-ups</span><span class="agency-product">Transactions</span><span class="agency-product">Revenue</span></div>
+          </article>
+          <article class="agency-panel agency-path agency-geo">
+            <div class="agency-path-tag">Transparent campaign operations</div>
+            <h3>Delivery and spend you can see</h3>
+            <p>Track budgets, spend, pacing, placements, and performance while our team manages execution.</p>
+            <div class="agency-path-flow"><span>Media + spend</span><b>→</b><span>Managed delivery</span><b>→</b><span>Client reporting</span></div>
+            <p><strong>You own the client relationship:</strong> we provide the operating team, DSP, supply connections, and measurement behind your offering.</p>
+            <div class="agency-products"><span class="agency-product">Budgets</span><span class="agency-product">Pacing</span><span class="agency-product">Performance</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="agency-partnership">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">A practical partnership</div>
+          <h2>Start with the use case. <span>Build from there.</span></h2>
+          <p class="section-copy">A partner call helps us understand your clients, current stack, and the fastest path to a useful first launch.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><div class="step-number">01 / CONNECT</div><h3>Map the campaign opportunity</h3><p>We review your client, objectives, audiences, budgets, creative, regulatory requirements, and measurement needs to define a practical managed-display launch.</p></article>
+          <article class="step"><div class="step-number">02 / CONFIGURE</div><h3>Build the delivery plan</h3><p>We translate campaign goals and regulatory requirements into the delivery plan: structure, budgets, supply, targeting, creative, tracking, and reporting.</p></article>
+          <article class="step"><div class="step-number">03 / LAUNCH</div><h3>We run the media</h3><p>Attention Signals manages spend, delivery, pacing, and optimization through our DSP while your clients use the white-label platform for visibility and reporting.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="agency-fit">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">What makes a strong channel partner</div>
+          <h2>Stay close to the customer. <span>We’ll stay close to the campaign.</span></h2>
+          <p class="section-copy">The strongest channel partnerships combine the Attention Signals platform and managed media operations with an agency’s customer-facing capabilities. We support you through each step and help you build confidence as you go.</p>
+        </div>
+        <div class="agency-fit-grid">
+          <article class="agency-panel agency-path">
+            <div class="agency-path-tag">You bring</div>
+            <h3>Customer knowledge and active participation</h3>
+            <ul class="agency-fit-list">
+              <li>Sell and plan campaigns with your customers.</li>
+              <li>Generate and send tag-placement instructions for attribution.</li>
+              <li>Add or create campaign creatives.</li>
+              <li>Work with customers to meet compliance requirements.</li>
+              <li>Manage expectations and day-to-day communication.</li>
+              <li>Build custom or rich reports from Attention Signals data.</li>
+            </ul>
+          </article>
+          <article class="agency-panel agency-path agency-geo">
+            <div class="agency-path-tag">We provide</div>
+            <h3>The platform, media team, and support</h3>
+            <ul class="agency-fit-list">
+              <li>White-label platform and multi-tenant workflows.</li>
+              <li>Our DSP and supply connections.</li>
+              <li>Media, spend, pacing, and optimization managed by our team.</li>
+              <li>Attribution infrastructure and campaign data.</li>
+              <li>Compliance-aware operational guidance.</li>
+              <li>Hands-on support to help your team succeed.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="agency-fit-note"><strong>You do not need a full ad-operations team to get started.</strong> Basic technical capability, willingness to learn, and commitment to staying engaged with the customer are what make a strong candidate. We help you build from there.</p>
+      </div>
+    </section>
+
+    <section class="agency-referral" id="agency-referral">
+      <div class="container">
+        <div class="agency-referral-box">
+          <div class="agency-referral-copy">
+            <div class="eyebrow">A simpler partner lane</div>
+            <h2>Prefer to <span>refer the opportunity?</span></h2>
+            <p>If managing a white-label programmatic offering is more than your agency wants to take on, send the opportunity to Attention Signals. Our team handles the client relationship and campaign delivery, and you get paid for bringing us the customer.</p>
+          </div>
+          <a class="button button-secondary" href="mailto:morgan@attentionsignals.io?subject=Attention%20Signals%20agency%20referral">Talk to Attention Signals about referrals <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
     <section id="how-it-works">
       <div class="container">
         <div class="section-head">
@@ -350,6 +586,9 @@
           <details><summary>What does the publisher product measure?</summary><p>It connects content consumption on one site to subsequent actions on another. It is designed to show the value of articles, posts, and sponsored content through downstream customer activity.</p></details>
           <details><summary>Does publisher measurement only apply to sponsored content?</summary><p>No. The same content-to-outcome measurement approach can apply to sponsored and non-sponsored articles and posts, depending on the measurement question and implementation.</p></details>
           <details><summary>Does Attention Signals offer managed media?</summary><p>For Advertisers and Publishers, Attention Signals is software-only measurement. For Agencies, it also provides a white-label managed-display partnership, with our team managing media, spend, delivery, pacing, and optimization through our DSP and supply connections.</p></details>
+          <details><summary>Can agencies present the offering under their own brand?</summary><p>Yes. White-label reporting, branded client experiences, and multi-tenant organization workflows are core parts of the agency platform. Your agency remains central to the client relationship.</p></details>
+          <details><summary>Can you run campaigns for regulated businesses?</summary><p>We help navigate regulatory and platform-policy requirements across campaign planning, creative, targeting, supply, and delivery. Requirements vary by advertiser and market, so we address them during onboarding and campaign setup.</p></details>
+          <details><summary>What does an agency need to handle?</summary><p>Agencies lead sales and planning, tag-placement instructions, creative work, customer compliance, expectation management, and custom reporting from supplied data. Attention Signals provides the platform, managed media operations, attribution infrastructure, and hands-on support.</p></details>
         </div>
       </div>
     </section>
@@ -379,5 +618,34 @@
       </div>
     </div>
   </footer>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const toggle = document.querySelector('[data-theme-toggle]');
+      const label = toggle.querySelector('.theme-toggle-label');
+      const systemTheme = window.matchMedia('(prefers-color-scheme: light)');
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      const applyTheme = theme => {
+        root.dataset.theme = theme;
+        themeColor.content = theme === 'light' ? '#f5f7fb' : '#090e1a';
+        const nextTheme = theme === 'light' ? 'dark' : 'light';
+        const action = `Switch to ${nextTheme} theme`;
+        toggle.setAttribute('aria-label', action);
+        toggle.title = action;
+        label.textContent = `${nextTheme === 'light' ? 'Light' : 'Dark'} mode`;
+      };
+      applyTheme(root.dataset.theme);
+      toggle.addEventListener('click', () => {
+        const theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+        applyTheme(theme);
+        try { localStorage.setItem('attention-signals-theme', theme); } catch {}
+      });
+      systemTheme.addEventListener('change', event => {
+        let savedTheme;
+        try { savedTheme = localStorage.getItem('attention-signals-theme'); } catch {}
+        if (!['light', 'dark'].includes(savedTheme)) applyTheme(event.matches ? 'light' : 'dark');
+      });
+    })();
+  </script>
 </body>
 </html>
