@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Attention Signals offers software-only attribution for advertisers and publishers, plus white-label managed display for agencies.">
+  <meta name="description" content="Attention Signals offers transparent measurement for advertisers and publishers, plus white-label managed media and attribution for agencies.">
   <meta name="theme-color" content="#090e1a">
-  <title>Attention Signals | Human Attention &amp; Attribution</title>
+  <title>Attention Signals | Measurement &amp; Managed Media</title>
   <link rel="icon" href="assets/attention-signals-favicon.svg" type="image/svg+xml">
   <script>
     (() => {
@@ -246,8 +246,11 @@
       .footer-inner { align-items: flex-start; flex-direction: column; }
     }
     @media (max-width: 520px) {
-      .attention-type { display: none; }
-      .attention-symbol { width: 52px; }
+      .brand-lockup { gap: 10px; }
+      .attention-symbol { width: 40px; }
+      .attention-wordmark { font-size: 19px; letter-spacing: -.6px; }
+      .attention-tagline, .theme-toggle { display: none; }
+      .nav-links { gap: 12px; }
       .attribution { align-items: flex-start; flex-direction: column; gap: 14px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -262,11 +265,11 @@
     <nav class="nav" aria-label="Main navigation">
       <a class="brand-lockup" href="#top" aria-label="Attention Signals home">
         <img class="attention-symbol" src="assets/attention-signals-symbol.svg" alt="Attention Signals">
-        <span class="attention-type" aria-hidden="true"><span class="attention-wordmark">Attention <span>Signals</span></span><span class="attention-tagline">MEASUREMENT &amp; ATTRIBUTION</span></span>
+        <span class="attention-type" aria-hidden="true"><span class="attention-wordmark">Attention <span>Signals</span></span><span class="attention-tagline">MEASUREMENT &amp; MANAGED MEDIA</span></span>
       </a>
       <div class="nav-links">
-        <a href="#advertisers">Advertisers</a>
-        <a href="#publishers">For Publishers</a>
+        <a href="#products">Products</a>
+        <a href="#measurement">Measurement</a>
         <a href="#agencies">For Agencies</a>
         <a href="#how-it-works">How it works</a>
         <a href="#faq">FAQ</a>
@@ -284,123 +287,73 @@
     <div class="hero" id="top">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Attention Signals / Human attention, measured</div>
+          <div class="eyebrow">Attention Signals / Measurement + managed media</div>
           <h1>Human attention <span>is the signal.</span></h1>
-          <p class="hero-copy">In a world of AI-generated content and automated activity, understanding what real people do matters more than ever. Attention Signals connects human attention to visits, sign-ups, and purchases.</p>
+          <p class="hero-copy">Connect advertising and content engagement to visits, sign-ups, and purchases. Choose measurement software for your existing operation, or a white-label managed-media partnership for your agency.</p>
           <div class="actions">
             <a class="button button-primary" href="mailto:morgan@attentionsignals.io?subject=Attention%20Signals">Let’s Talk <span aria-hidden="true">→</span></a>
-            <a class="button button-secondary" href="#products">Explore products and partnerships</a>
+            <a class="button button-secondary" href="#products">Explore products</a>
           </div>
-          <div class="hero-note"><span class="dot"></span>Software-only attribution for advertisers and publishers. Managed display for agencies.</div>
+          <div class="hero-note"><span class="dot"></span>Measurement for advertisers and publishers. Managed media for agencies.</div>
         </div>
         <figure class="hero-art">
           <img src="assets/human-journey.svg" data-dark-src="assets/human-journey.svg" data-light-src="assets/human-journey-light.svg" width="1200" height="900" alt="People see an ad or read content, then visit a website, complete a sign-up, or make a purchase, connected by the Attention Signals human pulse." fetchpriority="high">
           <figcaption>Real people. Meaningful actions. One connected customer journey.</figcaption>
         </figure>
       </div>
-      <div class="trust">View-through attribution · Content-to-outcome measurement · Managed display for agencies</div>
+      <div class="trust">Transparent attribution · DSP-neutral measurement · White-label managed media</div>
     </div>
 
     <section id="products">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">Attention Signals / Products and partnerships</div>
-          <h2>Attribution and managed media built around <span>the value you need to prove.</span></h2>
-          <p class="section-copy">Choose software-only measurement for your own operation, or let Attention Signals run managed display for your agency and clients.</p>
+          <h2>Two ways to turn attention into <span>evidence.</span></h2>
+          <p class="section-copy">Start with the operation you already run. Add transparent measurement to your campaigns and content, or give agency clients a branded offering with managed media included.</p>
         </div>
         <div class="product-grid">
           <article class="product">
-            <span class="product-tag">Attention Signals / Advertisers</span>
-            <h3>For Advertisers</h3>
-            <p>Connect ad exposure to visits, sign-ups, and purchases across campaigns you already run through your DSP.</p>
+            <span class="product-tag">For advertisers and publishers</span>
+            <h3>Attention Signals Measurement</h3>
+            <p>Connect advertising and content engagement to visits, sign-ups, and purchases while your team keeps control of campaigns, content, and optimization.</p>
             <ul class="feature-list">
               <li>View-through attribution, with or without a click.</li>
-              <li>Customer journey and content-path reporting.</li>
-              <li>Campaign, publisher, and inventory context.</li>
+              <li>Content-to-outcome customer journey reporting.</li>
+              <li>Inspectable touchpoints, matching methods, and attribution rules.</li>
             </ul>
-            <a href="#advertisers">Explore advertiser attribution <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="product impact">
-            <span class="product-tag">Attention Signals / Media companies</span>
-            <h3>For Publishers</h3>
-            <p>Use the Attention Signals tag to connect content consumption on your site to subsequent actions on another site, giving sponsors and advertisers evidence of your content’s value.</p>
-            <ul class="feature-list">
-              <li>Article, post, and sponsored-content measurement.</li>
-              <li>Visits, sign-ups, and purchases on another site.</li>
-              <li>Evidence for content sales, renewals, and upsells.</li>
-            </ul>
-            <a href="#publishers">Explore publisher measurement <span aria-hidden="true">→</span></a>
+            <a href="#measurement">Explore Measurement <span aria-hidden="true">→</span></a>
           </article>
           <article class="product agency">
-            <span class="product-tag">Attention Signals / Agencies</span>
-            <h3>For Agencies</h3>
-            <p>Give clients a white-label platform and managed display while Attention Signals handles media, spend, delivery, pacing, and optimization through our DSP and supply connections.</p>
+            <span class="product-tag">For agencies</span>
+            <h3>Attention Signals for Agencies</h3>
+            <p>Give clients a white-label platform and managed display while Attention Signals handles media, spend, delivery, pacing, and optimization.</p>
             <ul class="feature-list">
               <li>Branded campaign visibility and client reporting.</li>
-              <li>Compliance-aware managed-media operations.</li>
-              <li>View-through attribution included on every campaign.</li>
+              <li>DSP and exchange access without building ad operations.</li>
+              <li>Transparent attribution included on every campaign.</li>
             </ul>
             <a href="#agencies">Explore Attention Signals for Agencies <span aria-hidden="true">→</span></a>
           </article>
         </div>
-        <p class="family-note"><strong>One connected offering.</strong> Measurement software for advertisers and publishers, plus the operating team, DSP, and client platform for agencies.</p>
+        <p class="family-note"><strong>One product family.</strong> Software-only measurement for your own operation, or a managed partnership behind your agency’s brand.</p>
       </div>
     </section>
 
-    <section id="advertisers">
+    <section id="measurement">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">Attention Signals for Advertisers</div>
-          <h2>Your ads are running. <span>What happened next?</span></h2>
-          <p class="section-copy">Attention Signals attribution tags connect ad exposure to visits, sign-ups, and purchases. Follow the customer journey across sites and see which campaigns and inventory contributed to results—even when the customer never clicked.</p>
+          <div class="eyebrow">Attention Signals Measurement</div>
+          <h2>Your ads and content are running. <span>See what happens next.</span></h2>
+          <p class="section-copy">Attention Signals tags connect ad exposure and content readership to subsequent visits, sign-ups, and purchases. Follow the customer journey across sites and inspect the evidence behind each reported outcome.</p>
         </div>
         <div class="cards">
-          <article class="card"><div class="icon">01</div><h3>View-through attribution</h3><p>Measure visits, sign-ups, and purchases that follow an ad impression, including conversions without a click.</p></article>
-          <article class="card"><div class="icon">02</div><h3>Customer journey visibility</h3><p>See the content and site activity that preceded each conversion, with campaign and publisher context attached.</p></article>
-          <article class="card"><div class="icon">03</div><h3>Evidence for media decisions</h3><p>Identify which campaigns, publishers, and inventory contributed to outcomes so you can make better-informed buying decisions.</p></article>
+          <article class="card"><div class="icon">AD</div><h3>For advertisers</h3><p>Measure view-through outcomes across your existing DSP campaigns, with customer journey, campaign, publisher, and inventory context.</p></article>
+          <article class="card"><div class="icon">PB</div><h3>For publishers</h3><p>Connect articles, posts, and sponsored content to downstream actions, creating clearer evidence for content sales, renewals, and upsells.</p></article>
+          <article class="card"><div class="icon">EV</div><h3>Inspect the evidence</h3><p>See the touchpoints, matching method, campaign or content context, and attribution window behind each outcome.</p></article>
         </div>
         <div class="dsp-note">
-          <div><strong>Built for teams already buying media.</strong><span>Bring your DSP and existing campaigns. We provide the measurement tags and attribution reporting while your team retains control of buying and optimization.</span></div>
-          <div class="dsp-badge">ATTENTION SIGNALS</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="impact-section" id="publishers">
-      <div class="container">
-        <div class="impact-head">
-          <div>
-            <div class="eyebrow">Attention Signals / For Publishers</div>
-            <h2>Your content attracts readers. <span>Show what they do next.</span></h2>
-          </div>
-          <p class="section-copy">The Attention Signals tag connects activity on your site to activity on another. Show that people who read your articles, posts, or sponsored content subsequently visited, signed up, or made a purchase.</p>
-        </div>
-        <figure class="impact-art">
-          <picture>
-            <source media="(max-width: 680px)" srcset="assets/publisher-story-continues-mobile.svg" data-dark-srcset="assets/publisher-story-continues-mobile.svg" data-light-srcset="assets/publisher-story-continues-mobile-light.svg" width="600" height="1100">
-            <img src="assets/publisher-story-continues.svg" data-dark-src="assets/publisher-story-continues.svg" data-light-src="assets/publisher-story-continues-light.svg" width="900" height="650" alt="A person reads a sponsored story on your publication and subsequently visits another website, signs up, or purchases. The journey becomes sponsor-ready evidence." loading="lazy">
-          </picture>
-        </figure>
-        <ol class="impact-steps">
-          <li><strong>Measure readership</strong><span>Tag the articles, posts, and sponsored content you want to measure.</span></li>
-          <li><strong>Connect downstream actions</strong><span>Connect content consumption to subsequent visits, sign-ups, purchases, and other agreed actions on another site.</span></li>
-          <li><strong>Show the content-to-outcome journey</strong><span>Report which content appeared before those actions and give sponsors clearer evidence of your audience’s value.</span></li>
-        </ol>
-        <p class="measurement-example"><strong>Example:</strong> Someone reads a sponsored article on your site and later makes a purchase on the sponsor’s site. Attention Signals connects those events so you can include that journey in your sponsor reporting.</p>
-      </div>
-    </section>
-
-    <section class="value-section" id="commercial-value">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Turn readership into evidence</div>
-          <h2>Go beyond reads. <span>Show sponsors what happened next.</span></h2>
-          <p class="section-copy">Reach and impressions describe audience delivery. Attention Signals connects content readership to customer activity, giving you stronger evidence for sponsored-content sales, renewals, and upsells.</p>
-        </div>
-        <div class="cards">
-          <article class="card"><div class="icon">01</div><h3>Sell sponsored content</h3><p>Offer sponsors reporting that connects content readership to visits, sign-ups, and purchases alongside reach, reads, and engagement.</p></article>
-          <article class="card"><div class="icon">02</div><h3>Support renewals and upsells</h3><p>Bring sponsors evidence that their content appeared in customer journeys leading to meaningful actions.</p></article>
-          <article class="card"><div class="icon">03</div><h3>Understand valuable topics</h3><p>Compare the articles, posts, and topics that appear before downstream actions to inform your content and sales strategy.</p></article>
+          <div><strong>Built around your existing operation.</strong><span>Bring your DSP, campaigns, and content. We provide the measurement tags and attribution reporting while your team retains control of buying and optimization.</span></div>
+          <div class="dsp-badge">SOFTWARE-ONLY MEASUREMENT</div>
         </div>
       </div>
     </section>
@@ -409,14 +362,14 @@
       <div class="container">
         <div class="agency-hero-grid">
           <div>
-            <div class="eyebrow">Attention Signals for Agencies / Regulated advertising partnerships</div>
+            <div class="eyebrow">Attention Signals for Agencies / White-label programmatic partnerships</div>
             <h2>We run the media. <span>You grow the agency.</span></h2>
-            <p class="section-copy agency-hero-copy">A white-label platform and managed display service for channel partners serving regulated businesses. Give clients self-service reporting and campaign visibility while Attention Signals navigates regulatory requirements and manages spend, delivery, pacing, and optimization through our DSP and supply connections.</p>
+            <p class="section-copy agency-hero-copy">Give clients branded campaign visibility and reporting while Attention Signals provides the DSP, exchange access, campaign operations, and attribution behind your agency’s offering. You keep the client relationship; we manage media, spend, delivery, pacing, and optimization—without your agency needing to build a programmatic practice.</p>
             <div class="actions">
               <a class="button button-primary" href="mailto:morgan@attentionsignals.io?subject=Managed%20display%20partner%20call">Partner with Us! <span aria-hidden="true">→</span></a>
               <a class="button button-secondary" href="#agency-platform">Explore the partner platform</a>
             </div>
-            <div class="hero-note"><span class="dot"></span>Compliance-aware campaign operations. Managed media execution. View-through attribution on every campaign.</div>
+            <div class="hero-note"><span class="dot"></span>DSP and exchange access · Managed campaign operations · Transparent, configurable attribution</div>
           </div>
           <figure class="hero-art">
             <img src="assets/partner-clear-path.png" data-dark-src="assets/partner-clear-path.png" data-light-src="assets/partner-clear-path-light.png" width="1200" height="900" alt="A clear path through market, creative, supply, audience, and campaign setup requirements to a live campaign." loading="lazy">
@@ -430,127 +383,16 @@
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">The channel partner model</div>
-          <h2>Your white-label platform. <span>Our media team and DSP.</span></h2>
-          <p class="section-copy">Offer clients a branded self-service experience for campaign requests, visibility, and reporting. Behind it, Attention Signals manages compliance review, media, spend, delivery, and optimization as an extension of your agency.</p>
+          <h2>Your agency and brand. <span>Our infrastructure and operations.</span></h2>
+          <p class="section-copy">Offer clients a branded self-service experience for campaign requests, visibility, and reporting. Behind it, Attention Signals provides the DSP, exchange access, campaign operations, and attribution as an extension of your agency.</p>
         </div>
         <div class="cards agency-cards">
           <article class="card"><div class="icon">WP</div><h3>White-Label Platform</h3><p>Branded client experiences, campaign requests, reporting, and multi-tenant workflows give clients self-service access under your agency’s brand.</p></article>
-          <article class="card"><div class="icon">MD</div><h3>Managed Display</h3><p>Attention Signals plans and runs campaigns through our DSP and supply connections, managing budgets, spend, pacing, and delivery for your clients.</p></article>
-          <article class="card"><div class="icon">CO</div><h3>Compliance Operations</h3><p>Our team helps navigate regulatory and platform-policy requirements across creative, targeting, supply, campaign setup, and ongoing delivery.</p></article>
-          <article class="card"><div class="icon">VT</div><h3>View-Through Attribution</h3><p>Included on every campaign. Connect ad exposure to subsequent visits, sign-ups, transactions, and revenue with transparent, client-ready reporting.</p></article>
+          <article class="card"><div class="icon">DX</div><h3>DSP &amp; Exchange Access</h3><p>Use our DSP and supply connections to run programmatic campaigns without securing your own seat or building exchange relationships.</p></article>
+          <article class="card"><div class="icon">MO</div><h3>Managed Campaign Operations</h3><p>Attention Signals handles planning, setup, budgets, spend, delivery, pacing, and optimization for your clients.</p></article>
+          <article class="card"><div class="icon">TA</div><h3>Transparent Attribution</h3><p>Configure attribution windows and permitted matching methods, then inspect which interactions and rules produced each outcome.</p></article>
         </div>
-      </div>
-    </section>
-
-    <section class="agency-compliance" id="agency-compliance">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Compliance-aware managed display</div>
-          <h2>Regulated advertising is complex. <span>We help you navigate it.</span></h2>
-          <p class="section-copy">Regulatory and platform-policy obstacles can decide whether a campaign launches, where it runs, and how it performs. Attention Signals works through those requirements with you as part of onboarding, setup, and managed delivery.</p>
-        </div>
-        <div class="agency-compliance-layout">
-          <figure class="agency-compliance-art"><img src="assets/partner-compliance.png" data-dark-src="assets/partner-compliance.png" data-light-src="assets/partner-compliance-light.png" width="800" height="600" alt="Advertiser, market, creative, and supply requirements aligned into a compliance-checked delivery plan." loading="lazy"></figure>
-          <div class="cards agency-compliance-cards">
-            <article class="card"><div class="icon">CR</div><h3>Campaign &amp; Creative Review</h3><p>We assess advertiser, market, creative, and landing-page requirements before activation so regulatory issues surface early.</p></article>
-            <article class="card"><div class="icon">AG</div><h3>Audience &amp; Geographic Controls</h3><p>We account for location, audience, and targeting restrictions when building the campaign and selecting delivery settings.</p></article>
-            <article class="card"><div class="icon">SP</div><h3>Supply &amp; Platform Policies</h3><p>We navigate DSP, exchange, and publisher requirements and align supply selection with the campaign’s regulatory needs.</p></article>
-            <article class="card"><div class="icon">TO</div><h3>Transparent Operations</h3><p>You get clear communication about requirements, launch decisions, delivery, spend, and performance throughout the campaign.</p></article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="agency-attribution" id="agency-attribution">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Included on every campaign</div>
-          <h2>See what your campaigns <span>contributed.</span></h2>
-          <p class="section-copy">Every Attention Signals-managed display campaign includes view-through attribution. We connect ad exposure to downstream site activity and customer outcomes, then make delivery and performance visible to you and your clients.</p>
-        </div>
-        <div class="agency-attribution-grid">
-          <article class="agency-panel agency-path agency-path-with-art">
-            <div class="agency-path-visual"><img src="assets/partner-attribution.png" data-dark-src="assets/partner-attribution.png" data-light-src="assets/partner-attribution-light.png" width="800" height="600" alt="View-through attribution connecting ad exposure to visits and customer outcomes." loading="lazy"></div>
-            <div class="agency-path-tag">Included by default</div>
-            <h3>From ad exposure to customer action</h3>
-            <p>Attention Signals impression and site measurement connect served ads to subsequent visits, sign-ups, transactions, and revenue.</p>
-            <p>Measurement is part of the managed display service, with transparent reporting for every campaign.</p>
-            <div class="agency-products"><span class="agency-product">Sessions</span><span class="agency-product">Sign-ups</span><span class="agency-product">Transactions</span><span class="agency-product">Revenue</span></div>
-          </article>
-          <article class="agency-panel agency-path agency-geo">
-            <div class="agency-path-tag">Transparent campaign operations</div>
-            <h3>Delivery and spend you can see</h3>
-            <p>Track budgets, spend, pacing, placements, and performance while our team manages execution.</p>
-            <div class="agency-path-flow"><span>Media + spend</span><b>→</b><span>Managed delivery</span><b>→</b><span>Client reporting</span></div>
-            <p><strong>You own the client relationship:</strong> we provide the operating team, DSP, supply connections, and measurement behind your offering.</p>
-            <div class="agency-products"><span class="agency-product">Budgets</span><span class="agency-product">Pacing</span><span class="agency-product">Performance</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="agency-partnership">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">A practical partnership</div>
-          <h2>Start with the use case. <span>Build from there.</span></h2>
-          <p class="section-copy">A partner call helps us understand your clients, current stack, and the fastest path to a useful first launch.</p>
-        </div>
-        <div class="steps">
-          <article class="step"><div class="step-number">01 / CONNECT</div><h3>Map the campaign opportunity</h3><p>We review your client, objectives, audiences, budgets, creative, regulatory requirements, and measurement needs to define a practical managed-display launch.</p></article>
-          <article class="step"><div class="step-number">02 / CONFIGURE</div><h3>Build the delivery plan</h3><p>We translate campaign goals and regulatory requirements into the delivery plan: structure, budgets, supply, targeting, creative, tracking, and reporting.</p></article>
-          <article class="step"><div class="step-number">03 / LAUNCH</div><h3>We run the media</h3><p>Attention Signals manages spend, delivery, pacing, and optimization through our DSP while your clients use the white-label platform for visibility and reporting.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="agency-fit">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">What makes a strong channel partner</div>
-          <h2>Stay close to the customer. <span>We’ll stay close to the campaign.</span></h2>
-          <p class="section-copy">The strongest channel partnerships combine the Attention Signals platform and managed media operations with an agency’s customer-facing capabilities. We support you through each step and help you build confidence as you go.</p>
-        </div>
-        <div class="agency-fit-grid">
-          <article class="agency-panel agency-path">
-            <div class="agency-path-tag">You bring</div>
-            <h3>Customer knowledge and active participation</h3>
-            <ul class="agency-fit-list">
-              <li>Sell and plan campaigns with your customers.</li>
-              <li>Generate and send tag-placement instructions for attribution.</li>
-              <li>Add or create campaign creatives.</li>
-              <li>Work with customers to meet compliance requirements.</li>
-              <li>Manage expectations and day-to-day communication.</li>
-              <li>Build custom or rich reports from Attention Signals data.</li>
-            </ul>
-          </article>
-          <article class="agency-panel agency-path agency-geo">
-            <div class="agency-path-tag">We provide</div>
-            <h3>The platform, media team, and support</h3>
-            <ul class="agency-fit-list">
-              <li>White-label platform and multi-tenant workflows.</li>
-              <li>Our DSP and supply connections.</li>
-              <li>Media, spend, pacing, and optimization managed by our team.</li>
-              <li>Attribution infrastructure and campaign data.</li>
-              <li>Compliance-aware operational guidance.</li>
-              <li>Hands-on support to help your team succeed.</li>
-            </ul>
-          </article>
-        </div>
-        <p class="agency-fit-note"><strong>You do not need a full ad-operations team to get started.</strong> Basic technical capability, willingness to learn, and commitment to staying engaged with the customer are what make a strong candidate. We help you build from there.</p>
-      </div>
-    </section>
-
-    <section class="agency-referral" id="agency-referral">
-      <div class="container">
-        <div class="agency-referral-box">
-          <div class="agency-referral-copy">
-            <div class="eyebrow">A simpler partner lane</div>
-            <h2>Prefer to <span>refer the opportunity?</span></h2>
-            <p>If managing a white-label programmatic offering is more than your agency wants to take on, send the opportunity to Attention Signals. Our team handles the client relationship and campaign delivery, and you get paid for bringing us the customer.</p>
-          </div>
-          <a class="button button-secondary" href="mailto:morgan@attentionsignals.io?subject=Attention%20Signals%20agency%20referral">Talk to Attention Signals about referrals <span aria-hidden="true">→</span></a>
-        </div>
+        <p class="family-note"><a href="https://attentionsignals.github.io/channel-partner-landing/">See the full agency partnership <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
@@ -574,21 +416,29 @@
       </div>
     </section>
 
+    <section class="impact-section" id="engineering">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">For technical teams / Under the hood</div>
+          <h2>Want to inspect the technology <span>behind the products?</span></h2>
+          <p class="section-copy">Explore the shared collection and enrichment foundation, open-source baselines, public engineering roadmap, and production milestones behind Attention Signals.</p>
+          <a class="button button-secondary" href="https://github.com/AttentionSignals">Explore Attention Signals engineering <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
     <section id="faq">
       <div class="container">
         <div class="section-head faq">
           <div class="eyebrow">Common questions</div>
-          <h2>One connected brand. <span>Distinct ways to work together.</span></h2>
+          <h2>Choose the path that fits <span>your operation.</span></h2>
         </div>
         <div class="faq">
-          <details><summary>Do advertisers need to replace their DSP?</summary><p>No. Attention Signals is designed for teams already running campaigns through their own DSP. It adds our attribution measurement to your existing advertising operation.</p></details>
-          <details><summary>How does view-through attribution work?</summary><p>Our tags record ad exposure and subsequent activity on the advertiser’s site. Attention Signals connects visits, sign-ups, and purchases to prior impressions according to the agreed implementation and attribution rules, including conversions without a click.</p></details>
-          <details><summary>What does the publisher product measure?</summary><p>It connects content consumption on one site to subsequent actions on another. It is designed to show the value of articles, posts, and sponsored content through downstream customer activity.</p></details>
-          <details><summary>Does publisher measurement only apply to sponsored content?</summary><p>No. The same content-to-outcome measurement approach can apply to sponsored and non-sponsored articles and posts, depending on the measurement question and implementation.</p></details>
-          <details><summary>Does Attention Signals offer managed media?</summary><p>For Advertisers and Publishers, Attention Signals is software-only measurement. For Agencies, it also provides a white-label managed-display partnership, with our team managing media, spend, delivery, pacing, and optimization through our DSP and supply connections.</p></details>
+          <details><summary>Do advertisers need to replace their DSP?</summary><p>No. Attention Signals Measurement works with campaigns you already run through your own DSP. It adds attribution measurement while your team retains control of buying and optimization.</p></details>
+          <details><summary>What does publisher measurement show?</summary><p>It connects content consumption on one site to subsequent actions on another. You can show which articles, posts, and sponsored content preceded visits, sign-ups, and purchases.</p></details>
+          <details><summary>Does Attention Signals offer managed media?</summary><p>Yes, through Attention Signals for Agencies. The partnership combines a white-label client platform with managed display, campaign operations, and included view-through attribution.</p></details>
           <details><summary>Can agencies present the offering under their own brand?</summary><p>Yes. White-label reporting, branded client experiences, and multi-tenant organization workflows are core parts of the agency platform. Your agency remains central to the client relationship.</p></details>
-          <details><summary>Can you run campaigns for regulated businesses?</summary><p>We help navigate regulatory and platform-policy requirements across campaign planning, creative, targeting, supply, and delivery. Requirements vary by advertiser and market, so we address them during onboarding and campaign setup.</p></details>
-          <details><summary>What does an agency need to handle?</summary><p>Agencies lead sales and planning, tag-placement instructions, creative work, customer compliance, expectation management, and custom reporting from supplied data. Attention Signals provides the platform, managed media operations, attribution infrastructure, and hands-on support.</p></details>
+          <details><summary>Where can technical teams inspect the architecture?</summary><p>The Attention Signals GitHub organization provides the collection and enrichment architecture, source baselines, provenance, public roadmap, and engineering milestones.</p></details>
         </div>
       </div>
     </section>
@@ -610,7 +460,7 @@
     <div class="container">
       <div class="attribution">
         <img class="attribution-logo" src="assets/attention-signals-symbol.svg" alt="">
-        <div class="attribution-text"><strong>Attention Signals.</strong> Human attention, measured.<br>Software-only attribution for advertisers and publishers. Managed display for agencies.</div>
+        <div class="attribution-text"><strong>Attention Signals.</strong> Human attention, measured.<br>Measurement for advertisers and publishers. White-label managed media for agencies.</div>
       </div>
       <div class="footer-inner">
         <div>© 2026 Attention Signals</div>
